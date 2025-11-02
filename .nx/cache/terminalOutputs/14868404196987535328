@@ -1,0 +1,18 @@
+   ▲ Next.js 14.0.3
+   - Local:        http://localhost:3000
+   - Environments: .env
+   - Experiments (use at your own risk):
+     · externalDir
+
+ ✓ Ready in 1216ms
+ ✓ Compiled /src/middleware in 65ms (78 modules)
+ ○ Compiling /[lang] ...
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled /[lang] in 1716ms (790 modules)
+ ✓ Compiled in 96ms (341 modules)
+ ✓ Compiled in 175ms (767 modules)
+ ✓ Compiled in 64ms (767 modules)
+ ✓ Compiled in 113ms (767 modules)
+[?25h

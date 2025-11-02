@@ -1,0 +1,43 @@
+{
+  "run": {
+    "command": "cli run dev",
+    "startTime": "2025-11-02T19:54:32.002Z",
+    "endTime": "2025-11-02T19:57:58.737Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "backend:dev",
+      "target": "dev",
+      "projectName": "backend",
+      "hash": "8723982830920687126",
+      "startTime": "2025-11-02T19:54:32.006Z",
+      "endTime": "2025-11-02T19:57:58.734Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "bot:dev",
+      "target": "dev",
+      "projectName": "bot",
+      "hash": "1903930320985414745",
+      "startTime": "2025-11-02T19:54:32.006Z",
+      "endTime": "2025-11-02T19:57:58.735Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "frontend:dev",
+      "target": "dev",
+      "projectName": "frontend",
+      "hash": "14868404196987535328",
+      "startTime": "2025-11-02T19:54:32.006Z",
+      "endTime": "2025-11-02T19:57:58.737Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    }
+  ]
+}

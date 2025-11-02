@@ -1,0 +1,20 @@
+[INFO] 11:54:32 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.1, typescript ver. 5.3.2)
+Mongo connected
+GrammyError: Call to 'getMe' failed! (404: Not Found)
+    at toGrammyError (/Users/duyphan/tele-app/node_modules/grammy/out/core/error.js:35:12)
+    at ApiClient.callApi (/Users/duyphan/tele-app/node_modules/grammy/out/core/client.js:88:48)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at withRetries (/Users/duyphan/tele-app/node_modules/grammy/out/bot.js:485:41) {
+  method: 'getMe',
+  payload: undefined,
+  ok: false,
+  error_code: 404,
+  description: 'Not Found',
+  parameters: {}
+}
+GrammyError: Call to 'getMe' failed! (404: Not Found)
+    at toGrammyError (/Users/duyphan/tele-app/node_modules/grammy/out/core/error.js:35:12)
+    at ApiClient.callApi (/Users/duyphan/tele-app/node_modules/grammy/out/core/client.js:88:48)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at withRetries (/Users/duyphan/tele-app/node_modules/grammy/out/bot.js:485:41)
+[ERROR] 11:54:34 GrammyError: Call to 'getMe' failed! (404: Not Found)
